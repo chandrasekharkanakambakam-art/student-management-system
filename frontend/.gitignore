@@ -16,3 +16,30 @@ frontend/dist/
 # Editor
 .vscode/
 '@ | Set-Content -Encoding utf8 .gitignore
+
+
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+db.sqlite3
+staticfiles/
+
+# React
+node_modules/
+dist/
+.env.local
+.env.production
+
+venv/
+__pycache__/
+*.pyc
+.env
+db.sqlite3
+staticfiles/
+node_modules/
+dist/
+.env.local
+.env.production
